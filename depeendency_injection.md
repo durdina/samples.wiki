@@ -8,7 +8,7 @@ All of the containers nowadays use Java based configuration. This style benefits
 
 Typical Java Based configuration in Guice:
 
-```
+```java
 public class SomeModule extends AbstractModule {
 
     public void configure() {
